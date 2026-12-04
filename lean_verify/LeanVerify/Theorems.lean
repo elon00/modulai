@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms modulai_reentrancy_blocked
+#print axioms modulai_underpaid_rejected
+#print axioms modulai_zero_owner_rejected
+#print axioms modulai_mint_preserves_cap
+#print axioms modulai_mint_conserves_supply_diff
+end LeanVerify
